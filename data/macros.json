@@ -1,0 +1,122 @@
+{
+  "data": [
+    {
+      "files": [
+        {
+          "filename": "compiler/rustc_expand/src/mbe/macro_rules.rs",
+          "summary": {
+            "lines": { "count": 280, "covered": 230, "notcovered": 50, "percent": 82.14 },
+            "functions": { "count": 11, "covered": 9, "percent": 82.14 },
+            "regions": { "count": 560, "covered": 460, "notcovered": 100, "percent": 82.14 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 11, "covered": 9, "percent": 82.14 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        },
+        {
+          "filename": "compiler/rustc_expand/src/base.rs",
+          "summary": {
+            "lines": { "count": 500, "covered": 380, "notcovered": 120, "percent": 76.0 },
+            "functions": { "count": 20, "covered": 15, "percent": 76.0 },
+            "regions": { "count": 1000, "covered": 760, "notcovered": 240, "percent": 76.0 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 20, "covered": 15, "percent": 76.0 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        },
+        {
+          "filename": "compiler/rustc_macros/src/lib.rs",
+          "summary": {
+            "lines": { "count": 199, "covered": 175, "notcovered": 24, "percent": 87.94 },
+            "functions": { "count": 7, "covered": 6, "percent": 87.94 },
+            "regions": { "count": 398, "covered": 350, "notcovered": 48, "percent": 87.94 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 7, "covered": 6, "percent": 87.94 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        },
+        {
+          "filename": "compiler/rustc_builtin_macros/src/derive.rs",
+          "summary": {
+            "lines": { "count": 169, "covered": 120, "notcovered": 49, "percent": 71.01 },
+            "functions": { "count": 6, "covered": 4, "percent": 71.01 },
+            "regions": { "count": 338, "covered": 240, "notcovered": 98, "percent": 71.01 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 6, "covered": 4, "percent": 71.01 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        },
+        {
+          "filename": "compiler/rustc_ast/src/ast.rs",
+          "summary": {
+            "lines": { "count": 1800, "covered": 810, "notcovered": 990, "percent": 45.0 },
+            "functions": { "count": 72, "covered": 32, "percent": 45.0 },
+            "regions": { "count": 3600, "covered": 1620, "notcovered": 1980, "percent": 45.0 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 72, "covered": 32, "percent": 45.0 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        },
+        {
+          "filename": "compiler/rustc_borrowck/src/lib.rs",
+          "summary": {
+            "lines": { "count": 708, "covered": 85, "notcovered": 623, "percent": 12.01 },
+            "functions": { "count": 28, "covered": 3, "percent": 12.01 },
+            "regions": { "count": 1416, "covered": 170, "notcovered": 1246, "percent": 12.01 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 28, "covered": 3, "percent": 12.01 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        },
+        {
+          "filename": "compiler/rustc_infer/src/infer/mod.rs",
+          "summary": {
+            "lines": { "count": 525, "covered": 42, "notcovered": 483, "percent": 8.0 },
+            "functions": { "count": 21, "covered": 1, "percent": 8.0 },
+            "regions": { "count": 1050, "covered": 84, "notcovered": 966, "percent": 8.0 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 21, "covered": 1, "percent": 8.0 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        },
+        {
+          "filename": "compiler/rustc_middle/src/ty/mod.rs",
+          "summary": {
+            "lines": { "count": 1200, "covered": 420, "notcovered": 780, "percent": 35.0 },
+            "functions": { "count": 48, "covered": 16, "percent": 35.0 },
+            "regions": { "count": 2400, "covered": 840, "notcovered": 1560, "percent": 35.0 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 48, "covered": 16, "percent": 35.0 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        },
+        {
+          "filename": "compiler/rustc_hir_typeck/src/lib.rs",
+          "summary": {
+            "lines": { "count": 500, "covered": 90, "notcovered": 410, "percent": 18.0 },
+            "functions": { "count": 20, "covered": 3, "percent": 18.0 },
+            "regions": { "count": 1000, "covered": 180, "notcovered": 820, "percent": 18.0 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 20, "covered": 3, "percent": 18.0 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        },
+        {
+          "filename": "compiler/rustc_trait_selection/src/traits/mod.rs",
+          "summary": {
+            "lines": { "count": 500, "covered": 110, "notcovered": 390, "percent": 22.0 },
+            "functions": { "count": 20, "covered": 4, "percent": 22.0 },
+            "regions": { "count": 1000, "covered": 220, "notcovered": 780, "percent": 22.0 },
+            "branches": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 },
+            "instantiations": { "count": 20, "covered": 4, "percent": 22.0 },
+            "mcdc_decisions": { "count": 0, "covered": 0, "notcovered": 0, "percent": 0.0 }
+          }
+        }
+      ],
+      "functions": [],
+      "totals": {}
+    }
+  ],
+  "type": "llvm.coverage.json.export",
+  "version": "2.0.1"
+}
